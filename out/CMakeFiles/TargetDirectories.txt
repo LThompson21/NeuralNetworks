@@ -1,0 +1,3 @@
+C:/Development/CPP/NeuralNetworks/out/CMakeFiles/nns.dir
+C:/Development/CPP/NeuralNetworks/out/CMakeFiles/edit_cache.dir
+C:/Development/CPP/NeuralNetworks/out/CMakeFiles/rebuild_cache.dir

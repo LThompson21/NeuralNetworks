@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Development/CPP/NeuralNetworks/out",
+  "command": "C:\\PROGRA~1\\LLVM\\bin\\CLANG_~1.EXE -DNOMINMAX -IC:/Development/CPP/NeuralNetworks/include -O0 -g -Xclang -gcodeview -std=gnu++23 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -fvisibility=hidden -Wno-deprecated-volatile -o CMakeFiles\\nns.dir\\src\\main.cpp.obj -c C:\\Development\\CPP\\NeuralNetworks\\src\\main.cpp",
+  "file": "C:/Development/CPP/NeuralNetworks/src/main.cpp",
+  "output": "C:/Development/CPP/NeuralNetworks/out/CMakeFiles/nns.dir/src/main.cpp.obj"
+}
+]
